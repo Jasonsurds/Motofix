@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "425716021029",
+    "project_id": "motofix-87642",
+    "storage_bucket": "motofix-87642.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:425716021029:android:3d338bfe8c307d04448ccc",
+        "android_client_info": {
+          "package_name": "com.motofix.motofix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMNZFb8MquiEo5SXOKRFIxlYS-3UruKdU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
